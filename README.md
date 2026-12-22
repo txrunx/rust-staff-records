@@ -2,7 +2,7 @@
 
 Staff records, leave requests and working hours. One small Rust program with a web dashboard, sign-in and alerts.
 
-![Staff list with a leave request](docs/staff.jpg)
+![Staff list with a leave request](/docs/staff.jpg)
 
 ## What it does
 
